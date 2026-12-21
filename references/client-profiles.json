@@ -1,0 +1,105 @@
+{
+  "default": {
+    "display_name": "Default Enterprise Standard",
+    "stakeholder_color": null,
+    "enforce_stakeholder_color_consistency": true,
+    "ban_all_caps_stakeholder": true,
+    "require_step_full_stop": true,
+    "ban_process_description": true,
+    "ban_rocket_emoji": false,
+    "ban_all_emojis": false,
+    "dummy_keywords": [
+      "dummy",
+      "test ",
+      "sample ",
+      "demo ",
+      "training "
+    ],
+    "allowed_acronyms": [
+      "HR",
+      "IT",
+      "ESS",
+      "MSS",
+      "RC",
+      "TOIL",
+      "SGP",
+      "LOA",
+      "ID",
+      "IDs",
+      "PDF",
+      "OK",
+      "SSO",
+      "MFA",
+      "ERP"
+    ]
+  },
+  "obayashi": {
+    "display_name": "Obayashi",
+    "title_prefixes": [
+      "Obayashi ESS – ",
+      "Obayashi MSS – ",
+      "Obayashi HR – ",
+      "Obayashi "
+    ],
+    "stakeholder_color": "#009933",
+    "enforce_stakeholder_color_consistency": true,
+    "ban_all_caps_stakeholder": true,
+    "require_step_full_stop": true,
+    "ban_process_description": true,
+    "ban_rocket_emoji": true,
+    "ban_all_emojis": true,
+    "dummy_keywords": [
+      "dummy",
+      "test candidate",
+      "test employee",
+      "test manager",
+      "sample "
+    ],
+    "allowed_acronyms": [
+      "HR",
+      "IT",
+      "ESS",
+      "MSS",
+      "TOIL",
+      "SGP",
+      "LOA",
+      "ID",
+      "IDs",
+      "PDF",
+      "OK"
+    ]
+  },
+  "rainbow-centre": {
+    "display_name": "Rainbow Centre (RC)",
+    "title_prefixes": [
+      "RC ESS – ",
+      "RC MSS – ",
+      "RC HR – ",
+      "RC "
+    ],
+    "stakeholder_color": null,
+    "enforce_stakeholder_color_consistency": true,
+    "ban_all_caps_stakeholder": true,
+    "require_step_full_stop": true,
+    "ban_process_description": true,
+    "ban_rocket_emoji": false,
+    "ban_all_emojis": false,
+    "dummy_keywords": [
+      "dummy",
+      "test ",
+      "abs test"
+    ],
+    "allowed_acronyms": [
+      "HR",
+      "IT",
+      "ESS",
+      "MSS",
+      "RC",
+      "LOA",
+      "ID",
+      "IDs",
+      "PDF",
+      "OK"
+    ]
+  }
+}
