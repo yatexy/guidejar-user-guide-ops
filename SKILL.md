@@ -1,17 +1,24 @@
 ---
 name: guidejar-user-guide-ops
 description: >-
-  Full-autopilot operator for creating, recording, redacting, assembling, and QA-auditing
-  Guidejar user guides on www.guidejar.com (especially Workday ESS/MSS and enterprise
-  portals such as Obayashi and Rainbow Centre). Use when the user gives a website URL and
-  feature to record into Guidejar, wants to replace manual Guidejar step creation/blurring/
-  copywriting, asks to generate standardised Stakeholder cover slides, needs to QA-check or
-  auto-fix existing Guidejar links/collections, or mentions Guidejar SOP rules.
+  Full-autopilot operator for Guidejar user guides (www.guidejar.com, Workday ESS/MSS,
+  Obayashi, Rainbow Centre). Automatically trigger whenever the user mentions Guidejar,
+  pastes a guidejar.com URL, or asks in Chinese or English to record a website tutorial,
+  create/write a user guide or SOP, redact/blur screenshots, make Stakeholder slides, or
+  QA-check/fix a guide (e.g. 录教程, 做指南, 写操作手册, 录一下这个网页, 帮我录个Guidejar,
+  质检指南, 检查这个链接, 改文案, 顶部黑条打码, 做Obayashi指南).
 ---
 
 # Guidejar User Guide Operations
 
 End-to-end automation for creating and auditing compliant user guides directly inside **Guidejar (`www.guidejar.com/app`)**.
+
+## Zero-Friction Auto-Routing
+
+Infer intent automatically from minimal user input—never require the user to name this skill or fill out long forms:
+- **Pasted a `guidejar.com` URL** (e.g., `"检查一下 <url>"`, `"帮我修 <url>"`) → Run **Workflow 2 (QA Audit & Auto-Fix)**.
+- **Pasted a website URL + feature** (e.g., `"录个指南 <url> 请假流程"`, `"帮我录一下这个网页"`) → Run **Workflow 1 (Full Autopilot)**.
+- **Client auto-detection**: Match `Obayashi` → `obayashi`, `RC` / `Rainbow` → `rainbow-centre`, otherwise `default` (only ask if genuinely ambiguous).
 
 ## Mandatory 5-Rule Compliance Standard
 
